@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono&display=swap');
+
+body {
+    font-family: 'Space Mono';
+    padding: 0;
+    margin: 0;
+    background-color: #ccc;
+
+}
+
+main {
+    /* padding : 50px; */
+    /* padding: 50px 500px 30px 500px; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    padding: 20px;
+
+}
+.upper, .down {
+    width: 400px; 
+}
+
+.upper {
+    border: 3px solid black;
+    border-top-left-radius: 1em;
+    border-top-right-radius: 1em;
+    /* box-shadow: 0 0 5px rgb(0, 0, 0, 0.1); */
+    background-color: red;
+    height: 150px; 
+    box-shadow: 10px 10px 0px black;
+}
+
+.down{
+    background-color: white;
+     border: 3px solid black;
+     border-bottom-left-radius: 1em;
+    border-bottom-right-radius: 1em;
+    /* box-shadow: 10px 0 10px black; */
+    box-shadow: 10px 10px 0px black;
+    position: relative;
+}
+
+p{
+    padding: 10px;
+    margin: 30px;
+    border: 2px dashed gray;
+    background-color: #ccc;
+}
+
+button{
+    padding: 20px;
+    background-color: green;
+    border: 3px solid black;
+
+    box-shadow: 5px 5px 0px black;
+    color: white;
+    margin-bottom: 40px;
+    padding: 15px 40px;
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 2px 2px 0px black;
+}
+img{
+    position: absolute;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 120px;
+    padding: 5px;
+    border: 3px solid black;
+    background-color: white;
+}
+
+h1{
+    margin: 40px;;
+}
